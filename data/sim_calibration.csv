@@ -1,0 +1,5 @@
+core,config,benchmark,metric,simulation,board,difference_pct,note
+vexiiriscv,A,dhrystone,dmips_mhz,0.699,0.687,-1.8,"Verilator, DDR model latency 20 cycles; A: starting point of the design-space exploration"
+vexiiriscv,A,coremark,coremark_mhz,1.702,1.701,-0.1,
+vexiiriscv,E2,dhrystone,dmips_mhz,1.437,1.437,0.0,E2: final configuration
+vexiiriscv,E2,coremark,coremark_mhz,2.854,2.862,0.3,

@@ -1,0 +1,7 @@
+board,core,config,design,scope,cpu_hz,lut,lutram,ff,ramb36,ramb18,bram_tiles,dsp,wns_ns,whs_ns,note
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,design,81250000,12400,748,11690,14,14,21,4,0.327,0.026,final routed design; worst path QSPI SCK -> STARTUPE2; worst CPU path +0.903 ns (late ALU -> fetch)
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,core-in-context,81250000,4777,286,4574,6,4,8,4,0.903,,vexii_0/inst of the final routed design; WNS = worst setup path from or to the core
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,core-ooc,81250000,5408,,4616,,,9,4,1.131,,out of context (design-space exploration); 4834 slice LUT; register file in block RAM in this run
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,design,40625000,17701,1184,13778,16,4,18,4,0.525,0.036,routed full design
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,core-in-context,40625000,9951,480,6301,8,2,9,4,,,biriscv_0/inst of the routed design
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,core-ooc,40625000,10047,,6293,,,,4,,,out of context with SUPPORT_REGFILE_XILINX=1 (as in the block design); 11045 LUT / 7287 FF with 0

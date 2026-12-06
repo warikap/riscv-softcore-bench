@@ -1,0 +1,28 @@
+board,core,config,design,date,benchmark,variant,run,cycles,iterations,hz,secs,result,dmips,dmips_mhz,cm_mhz,valid,time_ok,host_secs,host_dev_pct,flags
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,dhrystone,O2-noinline,1,1188001514,3000000,81250000,14.622,205176.5,116.777,1.437,,1,1,14.622,0.00,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,dhrystone,O2-noinline,2,1188001325,3000000,81250000,14.622,205176.5,116.777,1.437,,1,1,14.622,0.00,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,dhrystone,O2-noinline,3,1188001385,3000000,81250000,14.622,205176.5,116.777,1.437,,1,1,14.622,0.00,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,coremark,O2,1,1047980635,3000,81250000,12.898,232.590,,,2.863,1,1,12.896,-0.02,-O2 -march=rv32im_zicsr -mabi=ilp32
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,coremark,O2,2,1048526156,3000,81250000,12.905,232.469,,,2.861,1,1,12.909,0.03,-O2 -march=rv32im_zicsr -mabi=ilp32
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,coremark,O2,3,1048237827,3000,81250000,12.901,232.533,,,2.862,1,1,12.906,0.04,-O2 -march=rv32im_zicsr -mabi=ilp32
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,dhrystone,O2-inline,1,1023001496,3000000,81250000,12.591,238269.4,135.612,1.669,,1,1,12.591,0.00,-O2 -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,dhrystone,O3-noinline,1,1185001438,3000000,81250000,14.585,205696.0,117.072,1.441,,1,1,14.575,-0.07,-O3 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,2026-12-06,coremark,O3,1,996486258,3000,81250000,12.264,244.609,,,3.011,1,1,12.271,0.06,-O3 -march=rv32im_zicsr -mabi=ilp32
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,dhrystone,O2-noinline,1,611741284,1500000,40625000,15.058,99613.2,56.695,1.396,,1,1,15.055,-0.02,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,dhrystone,O2-noinline,2,611741283,1500000,40625000,15.058,99613.2,56.695,1.396,,1,1,15.056,-0.01,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,dhrystone,O2-noinline,3,611741292,1500000,40625000,15.058,99613.2,56.695,1.396,,1,1,15.055,-0.02,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,coremark,O2,1,547340646,1500,40625000,13.473,111.334,,,2.741,1,1,13.472,-0.01,-O2 -march=rv32im_zicsr -mabi=ilp32
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,coremark,O2,2,547340640,1500,40625000,13.473,111.334,,,2.741,1,1,13.471,-0.01,-O2 -march=rv32im_zicsr -mabi=ilp32
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,coremark,O2,3,547340650,1500,40625000,13.473,111.334,,,2.741,1,1,13.471,-0.01,-O2 -march=rv32im_zicsr -mabi=ilp32
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,dhrystone,O2-inline,1,522001397,1500000,40625000,12.849,116738.2,66.442,1.635,,1,1,12.847,-0.02,-O2 -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,dhrystone,O3-noinline,1,591001642,1500000,40625000,14.548,103108.9,58.685,1.445,,1,1,14.543,-0.03,-O3 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,2026-12-05,coremark,O3,1,512984823,1500,40625000,12.627,118.790,,,2.924,1,1,12.634,0.06,-O3 -march=rv32im_zicsr -mabi=ilp32
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,dhrystone,O2-noinline,1,1980001265,5000000,133333336,14.850,336700.1,191.634,1.437,,1,1,14.847,-0.02,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,dhrystone,O2-noinline,2,1980001257,5000000,133333336,14.850,336700.1,191.634,1.437,,1,1,14.847,-0.02,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,dhrystone,O2-noinline,3,1980001259,5000000,133333336,14.850,336700.1,191.634,1.437,,1,1,14.847,-0.02,-O2 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,coremark,O2,1,1746769121,5000,133333336,13.101,381.657,,,2.862,1,1,13.097,-0.03,-O2 -march=rv32im_zicsr -mabi=ilp32
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,coremark,O2,2,1746769111,5000,133333336,13.101,381.657,,,2.862,1,1,13.096,-0.03,-O2 -march=rv32im_zicsr -mabi=ilp32
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,coremark,O2,3,1746769137,5000,133333336,13.101,381.657,,,2.862,1,1,13.096,-0.03,-O2 -march=rv32im_zicsr -mabi=ilp32
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,dhrystone,O2-inline,1,1705001227,5000000,133333336,12.788,391006.6,222.542,1.669,,1,1,12.783,-0.04,-O2 -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,dhrystone,O3-noinline,1,1975001186,5000000,133333336,14.813,337552.5,192.119,1.441,,1,1,14.811,-0.01,-O3 -fno-inline -march=rv32im_zicsr -mabi=ilp32 (libc/HAL -O2)
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,2026-12-09,coremark,O3,1,1660040286,5000,133333336,12.450,401.597,,,3.012,1,1,12.447,-0.02,-O3 -march=rv32im_zicsr -mabi=ilp32

@@ -1,0 +1,9 @@
+image,config,cycles_per_run,dcache_refills_per_run,dcache_writebacks_per_run,icache_refills_per_run,note
+dhrystone (rebuilt),A,814.0,2.0,2.0,0,
+dhrystone_inline (rebuilt),A,708.0,2.0,2.0,0,
+dhrystone (board image),A,814.0,2.0,2.0,0,run count patched to 20000/10000
+dhrystone_inline (board image),A,800.0,4.0,4.0,0,data layout shifted by 0x18 B: twice the D$ conflicts
+dhrystone (rebuilt),B,,0,0,0,
+dhrystone (rebuilt),C,,0,0,0,
+dhrystone (rebuilt),E2,396.0,0,0,0,
+dhrystone_inline (rebuilt),E2,341.0,0,0,0,

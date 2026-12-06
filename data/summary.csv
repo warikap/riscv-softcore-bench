@@ -1,0 +1,4 @@
+board,core,config,design,cpu_hz,dhrystone_runs,dhrystone_cycles_per_run,dmips,dmips_mhz,dhrystone_inline_dmips_mhz,dhrystone_o3_dmips_mhz,coremark_iterations,coremark,coremark_mhz,coremark_o3_mhz,coremark_crcfinal
+arty-a7-35,vexiiriscv,E2,vexiiriscv-arty-linux,81250000,3000000,396.0,116.777,1.437,1.669,1.441,3000,232.53,2.862,3.011,0xcc42
+arty-a7-35,biriscv,single-issue,biriscv-arty-linux,40625000,1500000,407.8,56.695,1.396,1.635,1.445,1500,111.334,2.741,2.924,0x25b5
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,133333336,5000000,396.0,191.634,1.437,1.669,1.441,5000,381.657,2.862,3.012,0xbd59

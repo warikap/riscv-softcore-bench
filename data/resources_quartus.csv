@@ -1,0 +1,11 @@
+board,core,config,design,scope,cpu_hz,alm,alut,ff,io_ff,mlab_bits,mlab_alm,m20k,block_mem_bits,dsp,wns_ns,whs_ns,fmax_mhz,note
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,design,133333333,8139.4,10192,13579,121,7016,180.0,45,500864,2,0.134,0.019,139.02,final fitted design; worst path SDRAM input (DRAM_CLK I/O path); fmax: restricted Fmax of the system clock (register to register)
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,core-in-context,133333333,5822.3,6794,9530,0,5176,110.0,26,195712,2,0.307,0.040,139.02,SocGen netlist VexiiAtum in the final design (core + CLINT + PLIC + bus bridges; same scope as the Arty core-in-context rows); WNS/WHS and fmax = 1/(T - WNS) of the paths from or to the core entity
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,core-entity-in-context,133333333,5128.2,5928,7816,0,5176,110.0,26,195712,2,0.307,0.040,139.02,VexiiRiscv entity only (without CLINT/PLIC and bus bridges); WNS/WHS: worst path from or to it
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,core-ooc,133333333,6060.0,7147,9652,0,5176,,26,195840,2,0.809,0.039,149.45,out of context: SocGen netlist VexiiAtum alone; all ports virtual pins; 7.5 ns clock; default settings
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,core-entity-ooc,133333333,4965.2,5879,7846,,,,26,,2,,,,VexiiRiscv entity inside the same out-of-context run
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,sdram-controller,133333333,170.1,287,352,0,0,0.0,0,0,0,,,,SDR SDRAM controller sdr_ctrl of vexiiriscv-atum-linux (command engine and Avalon-MM wrapper); its I/O registers are counted in the design row only
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,uart,133333333,285.8,418,372,0,672,20.0,0,0,0,,,,altera_16550_uart
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,bootrom,133333333,35.9,38,3,0,0,0.0,16,262144,0,,,,boot ROM (on-chip memory)
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,interconnect,133333333,575.8,1017,956,0,0,0.0,1,8192,0,,,,Platform Designer interconnects (memory and peripheral)
+atum-a3-nano,vexiiriscv,E2,vexiiriscv-atum-linux,mailbox,133333333,1214.7,1576,2282,0,1168,50.0,2,34816,0,,,,SDM mailbox client and the fabric Quartus adds for it (configuration flash access from the SoC)

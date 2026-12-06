@@ -1,0 +1,16 @@
+config,options_added_to_start,slice_lut,lut_cells,ff,bram_tiles,dsp,wns_ns_at_81p25mhz,fmax_ooc_mhz,dhrystone_cycles_20000_runs,dmips_mhz,coremark_cycles_10_iterations,coremark_mhz,note
+A,,4026,4515,3923,4,4,2.792,105.1,16281131,0.699,5874405,1.702,"starting point: 1-way L1, no branch prediction"
+R,--regfile-async,4004,4508,3822,4,4,3.289,110.9,15041123,0.757,5407559,1.849,
+P,--with-btb --with-gshare --with-ras,4247,4724,4261,6,4,1.873,95.8,10701653,1.064,3987533,2.508,
+B,4-way L1,4498,4974,4246,13,4,1.621,93.6,14440791,0.788,5838589,1.713,
+C,4-way L1 + prediction,4701,5165,4584,15,4,0.859,87.3,8861235,1.285,3949743,2.532,
+Cr,C + --relaxed-btb,4678,5141,4587,15,4,2.718,104.3,9321193,1.221,4261065,2.347,
+D,C + --regfile-async --with-lsu-bypass --div-ipc,4669,5145,4536,15,4,0.809,87.0,8621170,1.320,3906549,2.560,
+E,D + --with-late-alu,5139,5659,4824,15,4,1.014,88.5,7921183,1.437,3504111,2.854,
+E2,E with 2-way L1 and without --div-ipc,4834,5408,4616,9,4,1.131,89.5,7921394,1.437,3504221,2.854,final configuration
+Er,E + --relaxed-btb,5111,5655,4827,15,4,0.915,87.8,9081102,1.253,3877082,2.579,
+Er2,Er with 2-way L1,4791,5307,4619,9,4,1.272,90.6,9081285,1.253,3877114,2.579,
+G,E + refill/write-back x2 + store buffer + I$ prefetch + radix-4 divider,5493,6286,5215,18.5,4,1.021,88.6,7840963,1.452,3502849,2.855,new mBus ID 0x6 flagged by the testbench
+Gr,G + --relaxed-btb,5425,6171,5218,18.5,4,1.077,89.0,9000882,1.265,3875788,2.580,new mBus ID 0x6 flagged by the testbench
+F,E + --dual-issue,7823,8352,6432,15,4,-0.146,80.3,6161267,1.848,2806873,3.563,does not meet timing at 81.25 MHz
+F2,E2 + --dual-issue,,,,,4,,,6161528,1.847,2807024,3.562,not implemented; estimated about 7500 slice LUT and negative WNS
